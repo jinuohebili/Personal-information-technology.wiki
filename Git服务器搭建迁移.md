@@ -60,6 +60,6 @@ git push后 client就有权限做操作了。
 下面是具体配置片段：
 repo ae/berry/.+$
 C = @ae
-- refs/heads/master = xiaowenzhou feili feili1 jiaowang shuaishen shuanishen1                //通过‘-’ 去掉其他组员对master分支的权限。更多权限要去参考Gitolite官方文档。
+- refs/heads/master = xiaowenzhou feili feili1 jiaowang shuaishen shuanishen1          //通过‘-’ 去掉其他组员对master分支的权限。更多权限要去参考Gitolite官方文档。
 RW+CD = @ae
 R = @all
