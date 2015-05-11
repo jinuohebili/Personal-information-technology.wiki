@@ -5,8 +5,8 @@ Gitolite(Git 服务管理工具)下载： git clone git://github.com/sitaramc/gi
 Git下载:   http://git-scm.com/
 Gitweb下载:   git clone git://git.kernel.org/pub/scm/git/git.git
 Gitweb样式下载:   https://github.com/kogakure/gitweb-theme
-Git官方中文文档
-Gitweb官方中文文档
+[Git官方中文文档](http://git-scm.com/book/zh/v1)
+[Gitweb官方中文文档](http://git-scm.com/book/zh/v1/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E7%9A%84-Git-GitWeb)
  
 二、安装
 创建Git账号
