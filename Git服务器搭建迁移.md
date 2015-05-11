@@ -1,6 +1,6 @@
 导语：用了这么久的git，总结了下最基本的搭建迁移。
 
-一、软件下载
+一、软件下载 
 Gitolite(Git 服务管理工具)下载:git clone git://github.com/sitaramc/gitolite
 Git下载:http://git-scm.com/
 Gitweb下载:git clone git://git.kernel.org/pub/scm/git/git.git
